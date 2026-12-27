@@ -1,13 +1,23 @@
-💞️💞️ EN -- JAGO - platform for designing and developing programs for various purposes (2023).
+<strong>
+ 
+- <a href="https://yu-2025.github.io/inf/info_EN.html" target="_blank">💞️💞️ EN
+-- JAGO - platform for designing and developing programs for various purposes (2023).</a>
 
-👋👋 RU -- JAGO - платформа для проектирования и разработки программ различного назначения.
+- <a href="https://yu-2025.github.io/inf/info_RU.html" target="_blank">👋👋 RU
+-- JAGO - платформа для проектирования и разработки программ различного назначения.</a>
 
-🌱🌱 LV -- JAGO - platforma dažādu mērķu programmu projektēšanai un izstrādei.
+- <a href="https://yu-2025.github.io/inf/info_LV.html" target="_blank">🌱🌱 LV
+-- JAGO - platforma dažādu mērķu programmu projektēšanai un izstrādei.</a>
 
-💞️💞️ DE -- JAGO – Plattform zum Entwerfen und Entwickeln von Programmen für verschiedene Zwecke.
+- <a href="https://yu-2025.github.io/inf/info_DE.html" target="_blank">💞️💞️ DE
+-- JAGO – Plattform zum Entwerfen und Entwickeln von Programmen für verschiedene Zwecke.</a>
 
-👋👋 FR -- JAGO - plateforme de conception et de développement de programmes à des fins diverses.
+- <a href="https://yu-2025.github.io/inf/info_FR.html" target="_blank">👋👋 FR
+-- JAGO - plateforme de conception et de développement de programmes à des fins diverses.</a>
 
-🌱🌱 ES -- JAGO - plataforma para diseñar y desarrollar programas para diversos fines.
+- <a href="https://yu-2025.github.io/inf/info_ES.html" target="_blank">🌱🌱 ES
+-- JAGO - plataforma para diseñar y desarrollar programas para diversos fines.</a>
+-
+- 👀👀 Yuri UTKIN , e-mail: yu-2026@inbox.lv
 
-👀👀 Yuri UTKIN , e-mail: yu-2026@inbox.lv
+</strong>
